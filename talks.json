@@ -1,0 +1,75 @@
+[
+  {
+    "type": "talk",
+    "time": "10:00 AM - 11:00 AM",
+    "title": "The Future of Asynchronous JavaScript",
+    "speakers": ["Ada Lovelace"],
+    "category": ["JavaScript", "WebDev", "Future Tech"],
+    "description": "A deep dive into the evolution of async patterns in JavaScript, from callbacks to Promises and async/await, and a look at what the future holds."
+  },
+  {
+    "type": "break",
+    "time": "11:00 AM - 11:10 AM",
+    "title": "Coffee Break"
+  },
+  {
+    "type": "talk",
+    "time": "11:10 AM - 12:10 PM",
+    "title": "Advanced CSS Grids and Layouts",
+    "speakers": ["Grace Hopper"],
+    "category": ["CSS", "Frontend", "Design"],
+    "description": "Unlock the full potential of CSS Grid to create complex, responsive, and beautiful web layouts that were once thought impossible."
+  },
+  {
+    "type": "break",
+    "time": "12:10 PM - 12:20 PM",
+    "title": "Transition"
+  },
+  {
+    "type": "talk",
+    "time": "12:20 PM - 1:20 PM",
+    "title": "Building Scalable APIs with Node.js",
+    "speakers": ["Alan Turing", "John von Neumann"],
+    "category": ["Node.js", "Backend", "APIs"],
+    "description": "Explore best practices for designing and building RESTful APIs that are scalable, maintainable, and secure using the Node.js ecosystem."
+  },
+  {
+    "type": "break",
+    "time": "1:20 PM - 2:20 PM",
+    "title": "Lunch Break"
+  },
+  {
+    "type": "talk",
+    "time": "2:20 PM - 3:20 PM",
+    "title": "Introduction to Machine Learning with Python",
+    "speakers": ["Geoffrey Hinton"],
+    "category": ["Python", "AI/ML"],
+    "description": "A beginner-friendly introduction to the core concepts of Machine Learning and how to get started using popular Python libraries like Scikit-learn."
+  },
+  {
+    "type": "break",
+    "time": "3:20 PM - 3:30 PM",
+    "title": "Transition"
+  },
+  {
+    "type": "talk",
+    "time": "3:30 PM - 4:30 PM",
+    "title": "The Power of Component-Based Architecture",
+    "speakers": ["Margaret Hamilton"],
+    "category": ["Software Architecture", "Frontend"],
+    "description": "Learn how to structure your applications using a component-based approach, leading to more reusable, maintainable, and testable code."
+  },
+  {
+    "type": "break",
+    "time": "4:30 PM - 4:40 PM",
+    "title": "Transition"
+  },
+  {
+    "type": "talk",
+    "time": "4:40 PM - 5:40 PM",
+    "title": "Cybersecurity in a Cloud-Native World",
+    "speakers": ["Kevin Mitnick"],
+    "category": ["Cybersecurity", "Cloud", "DevOps"],
+    "description": "An overview of the modern security challenges and strategies for securing applications and infrastructure in a cloud-native environment."
+  }
+]
